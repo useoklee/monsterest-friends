@@ -16,7 +16,7 @@ Monsterest Friends doesn't collect personal information.
 - The app from the Mac App Store or Microsoft Store doesn't connect to the internet.
 - Steam buttons open the Monsterest page on Steam in your browser. The link says which screen of the app you came from, not who you are.
 
-Contact: braverymoment@gmail.com
+Contact: memcardhq@gmail.com
 
 In effect from November 28, 2026.
 
@@ -34,7 +34,7 @@ In effect from November 28, 2026.
 - Mac App Store와 Microsoft Store에서 받은 앱은 인터넷에 연결하지 않아요.
 - 스팀 버튼을 누르면 브라우저에서 괴물여관의 스팀 페이지가 열려요. 주소에는 앱의 어느 화면에서 눌렀는지만 담기고, 누구인지는 담기지 않아요.
 
-문의: braverymoment@gmail.com
+문의: memcardhq@gmail.com
 
 2026년 11월 28일부터 적용해요.
 
@@ -52,6 +52,6 @@ In effect from November 28, 2026.
 - Mac App StoreとMicrosoft Storeから入手したアプリは、インターネットに接続しません。
 - Steamのボタンを押すと、ブラウザでモンスター宿屋のSteamページが開きます。リンクにはアプリのどの画面から開いたかだけが含まれ、だれが開いたかは含まれません。
 
-お問い合わせ: braverymoment@gmail.com
+お問い合わせ: memcardhq@gmail.com
 
 2026年11月28日から適用します。
