@@ -12,8 +12,7 @@ Monsterest Friends doesn't collect personal information.
 
 ### When the app goes online
 
-- The app downloaded from the website (sile.to/timer) checks GitHub for a new version once each time it starts. As with opening any website, GitHub receives your IP address.
-- The app from the Mac App Store or Microsoft Store doesn't connect to the internet.
+- The app doesn't connect to the internet on its own.
 - Steam buttons open the Monsterest page on Steam in your browser. The link says which screen of the app you came from, not who you are.
 
 Contact: memcardhq@gmail.com
@@ -30,8 +29,7 @@ In effect from November 28, 2026.
 
 ### 인터넷에 연결하는 때
 
-- 웹사이트(sile.to/timer)에서 받은 앱은 켤 때 한 번, 새 버전이 나왔는지 GitHub에서 확인해요. 이때 웹사이트를 열 때처럼 IP 주소가 GitHub에 전해져요.
-- Mac App Store와 Microsoft Store에서 받은 앱은 인터넷에 연결하지 않아요.
+- 앱은 스스로 인터넷에 연결하지 않아요.
 - 스팀 버튼을 누르면 브라우저에서 괴물여관의 스팀 페이지가 열려요. 주소에는 앱의 어느 화면에서 눌렀는지만 담기고, 누구인지는 담기지 않아요.
 
 문의: memcardhq@gmail.com
@@ -48,8 +46,7 @@ In effect from November 28, 2026.
 
 ### インターネットに接続するとき
 
-- ウェブサイト(sile.to/timer)からダウンロードしたアプリは、起動のたびに一度、新しいバージョンがあるかをGitHubで確認します。このとき、ウェブサイトを開くときと同じように、IPアドレスがGitHubに伝わります。
-- Mac App StoreとMicrosoft Storeから入手したアプリは、インターネットに接続しません。
+- アプリが自分からインターネットに接続することはありません。
 - Steamのボタンを押すと、ブラウザでモンスター宿屋のSteamページが開きます。リンクにはアプリのどの画面から開いたかだけが含まれ、だれが開いたかは含まれません。
 
 お問い合わせ: memcardhq@gmail.com
