@@ -1,0 +1,228 @@
+:root {
+  --ink: #3b2120;
+  --paper: #eae2da;
+  --paper-deep: #ddd4cb;
+  --focus: #f4932b;
+  --px: 3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", "Yu Gothic UI", "Segoe UI", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  word-break: keep-all;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px 96px;
+}
+
+section {
+  margin-top: 96px;
+}
+
+h1 {
+  margin: 48px 0 8px;
+  font-size: 40px;
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 0 0 32px;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.languages {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 16px 24px 0;
+}
+
+.languages button {
+  border: 0;
+  border-radius: 999px;
+  padding: 4px 12px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.languages button[aria-current="true"] {
+  background: var(--paper-deep);
+}
+
+.lane {
+  position: relative;
+  height: calc(96px * var(--px));
+  margin-top: 16px;
+  overflow: hidden;
+}
+
+.kako {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(96px * var(--px));
+  height: calc(96px * var(--px));
+  background: url("../img/kako-walk.png") 0 0 / calc(768px * var(--px)) calc(96px * var(--px));
+  image-rendering: pixelated;
+  animation: kako-step 0.8s steps(8) infinite, kako-stroll 24s linear infinite;
+}
+
+@keyframes kako-step {
+  to {
+    background-position-x: calc(-768px * var(--px));
+  }
+}
+
+@keyframes kako-stroll {
+  0% {
+    left: 0;
+    transform: scaleX(1);
+  }
+  49.99% {
+    left: calc(100% - 96px * var(--px));
+    transform: scaleX(1);
+  }
+  50% {
+    left: calc(100% - 96px * var(--px));
+    transform: scaleX(-1);
+  }
+  99.99% {
+    left: 0;
+    transform: scaleX(-1);
+  }
+  100% {
+    left: 0;
+    transform: scaleX(1);
+  }
+}
+
+.button {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 14px 32px;
+  background: var(--paper-deep);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.button.dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.screens {
+  display: flex;
+  gap: 16px;
+}
+
+.screens img {
+  flex: 1 1 0;
+  min-width: 0;
+  border-radius: 24px;
+  background: var(--focus);
+  object-fit: contain;
+}
+
+.screen-menu {
+  padding: 16px;
+}
+
+.screen-focus {
+  image-rendering: pixelated;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  padding: 0 24px 48px;
+  font-size: 14px;
+}
+
+footer a {
+  color: inherit;
+}
+
+.shadows {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: calc(8px * var(--px));
+}
+
+.shadows img {
+  width: calc(var(--w) * var(--px) * 1px);
+  max-width: none;
+  image-rendering: pixelated;
+}
+
+.game img {
+  border-radius: 24px;
+}
+
+.game p {
+  margin: 24px 0;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --px: 2;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  section {
+    margin-top: 72px;
+  }
+
+  .shadows {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+
+  .screens {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .screen-focus {
+    max-width: 256px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kako {
+    animation: none;
+    left: calc(50% - 48px * var(--px));
+  }
+}

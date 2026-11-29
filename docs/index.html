@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>괴물여관 친구들</title>
+<meta name="description" content="괴물 친구와 함께하는 집중 타이머">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="languages" aria-label="Language">
+  <button type="button" data-lang="ko">한국어</button>
+  <button type="button" data-lang="en">English</button>
+  <button type="button" data-lang="ja">日本語</button>
+</nav>
+
+<main>
+  <header class="hero">
+    <h1 data-text="app_name">괴물여관 친구들</h1>
+    <p data-text="tagline">괴물 친구와 함께하는 집중 타이머</p>
+    <div class="lane" aria-hidden="true"><div class="kako"></div></div>
+  </header>
+
+  <section class="screens">
+    <img class="screen-menu" data-src="img/screen-menu-{lang}.png" src="img/screen-menu-ko.png" width="944" height="1015" alt="">
+    <img class="screen-focus" src="img/screen-focus.png" width="512" height="544" alt="">
+  </section>
+
+  <section class="friends">
+    <h2 data-text="friends_title">집중을 마치면 친구가 놀러 와요</h2>
+    <div class="shadows" aria-hidden="true">
+      <img src="img/shadow-albear.png" style="--w:48" alt="">
+      <img src="img/shadow-fru.png" style="--w:44" alt="">
+      <img src="img/shadow-komuru.png" style="--w:19" alt="">
+      <img src="img/shadow-punibuni.png" style="--w:29" alt="">
+      <img src="img/shadow-rabbit.png" style="--w:18" alt="">
+    </div>
+  </section>
+
+  <section class="game">
+    <img data-src="img/game-{lang}.png" src="img/game-ko.png" width="920" height="430" alt="">
+    <p data-text="game">나만의 개성을 담은 괴물 숙소를 만드세요.
+오늘은 어떤 손님이 찾아올까요?</p>
+    <a class="button dark" id="wishlist" href="https://store.steampowered.com/app/2895410?utm_source=companion&amp;utm_medium=website&amp;utm_campaign=website" data-text="wishlist">스팀에서 찜하기</a>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/useoklee/monsterest-friends/blob/main/PRIVACY.md" data-text="privacy">개인정보처리방침</a>
+  <a href="mailto:memcardhq@gmail.com">memcardhq@gmail.com</a>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
