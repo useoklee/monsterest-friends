@@ -6,6 +6,20 @@
   --px: 3;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eae2da;
+    --paper: #241a19;
+    --paper-deep: #3b2b29;
+    color-scheme: dark;
+  }
+
+  .shadows img {
+    filter: brightness(0) invert(1);
+    opacity: 0.36;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
