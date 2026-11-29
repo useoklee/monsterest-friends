@@ -43,10 +43,13 @@ function preferredLanguage() {
 function showLanguage(lang) {
   const texts = TEXTS[lang];
   document.documentElement.lang = lang;
-  document.title = texts.app_name;
+  document.title = texts[document.documentElement.dataset.title || "app_name"];
   document.querySelector('meta[name="description"]').content = texts.tagline;
   for (const element of document.querySelectorAll("[data-text]")) {
     element.textContent = texts[element.dataset.text];
+  }
+  for (const element of document.querySelectorAll("[data-only]")) {
+    element.hidden = element.dataset.only !== lang;
   }
   for (const image of document.querySelectorAll("img[data-src]")) {
     image.src = image.dataset.src.replace("{lang}", lang);
@@ -62,6 +65,9 @@ function carryTouchpointToSteam() {
     return;
   }
   const link = document.getElementById("wishlist");
+  if (!link) {
+    return;
+  }
   const steam = new URL(link.href);
   steam.searchParams.set("utm_medium", "app");
   steam.searchParams.set("utm_campaign", touchpoint);

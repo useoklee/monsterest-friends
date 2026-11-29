@@ -157,6 +157,40 @@ img {
   image-rendering: pixelated;
 }
 
+.policy {
+  max-width: 640px;
+  text-align: left;
+}
+
+.policy h1 {
+  margin-top: 8px;
+  font-size: 30px;
+}
+
+.policy h2 {
+  margin: 40px 0 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.policy p {
+  margin: 16px 0;
+}
+
+.policy ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.policy .home {
+  margin-top: 32px;
+  font-size: 14px;
+}
+
+.policy a {
+  color: inherit;
+}
+
 footer {
   display: flex;
   flex-wrap: wrap;
