@@ -14,26 +14,14 @@
 <body>
 <main class="policy">
   <p class="home"><a href="../../" data-text="app_name">괴물여관 친구들</a></p>
-  <div data-only="ko">
-    <h1>앱으로 돌아가는 중이에요</h1>
-    <p>앱이 열리지 않으면 <a class="return" href="../../">여기를 눌러 주세요</a>. 다 되면 이 창은 닫아도 돼요.</p>
-  </div>
-  <div data-only="en">
-    <h1>Taking you back to the app</h1>
-    <p>If the app doesn't open, <a class="return" href="../../">click here</a>. You can close this window when it's done.</p>
-  </div>
-  <div data-only="ja">
-    <h1>アプリに戻っています</h1>
-    <p>アプリが開かないときは<a class="return" href="../../">ここを押してください</a>。終わったらこのウィンドウは閉じてかまいません。</p>
-  </div>
+  <p data-only="ko">이 창은 닫아도 돼요.</p>
+  <p data-only="en">You can close this window.</p>
+  <p data-only="ja">このウィンドウは閉じてかまいません。</p>
 </main>
 
 <script src="../../js/main.js"></script>
 <script>
 const app = "monsterestfriends://todoist" + location.search;
-for (const link of document.querySelectorAll(".return")) {
-  link.href = app;
-}
 history.replaceState(null, "", location.pathname);
 location.href = app;
 </script>
