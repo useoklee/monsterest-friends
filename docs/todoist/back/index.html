@@ -1,26 +1,58 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<title>괴물여관 친구들</title>
-<meta name="description" content="괴물 친구와 함께하는 집중 타이머">
-<link rel="icon" href="../../img/icon.png">
-<link rel="stylesheet" href="../../css/style.css">
+<title>Monsterest Friends</title>
+<link rel="icon" href="/img/icon.png">
+<style>
+body {
+  margin: 0;
+  padding: 40px 24px;
+  background: #eae2da;
+  color: #3b2120;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "Malgun Gothic", "Yu Gothic UI", "Segoe UI", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+a {
+  color: inherit;
+  font-size: 14px;
+}
+[hidden] {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #241a19;
+    color: #eae2da;
+  }
+}
+</style>
 </head>
 <body>
-<main class="policy">
-  <p class="home"><a href="../../" data-text="app_name">괴물여관 친구들</a></p>
-  <p data-only="ko">이 창은 닫아도 돼요.</p>
-  <p data-only="en">You can close this window.</p>
-  <p data-only="ja">このウィンドウは閉じてかまいません。</p>
+<main>
+  <p><a href="/">Monsterest Friends</a></p>
+  <p lang="ko" hidden>이 창은 닫아도 돼요.</p>
+  <p lang="en">You can close this window.</p>
+  <p lang="ja" hidden>このウィンドウは閉じてかまいません。</p>
 </main>
 
-<script src="../../js/main.js"></script>
 <script>
+const lines = [...document.querySelectorAll("p[lang]")];
+const wanted = navigator.languages.map((language) => language.slice(0, 2).toLowerCase());
+const lang = wanted.find((code) => lines.some((line) => line.lang === code)) || "en";
+document.documentElement.lang = lang;
+for (const line of lines) {
+  line.hidden = line.lang !== lang;
+}
 const app = "monsterestfriends://todoist" + location.search;
 history.replaceState(null, "", location.pathname);
 location.href = app;
